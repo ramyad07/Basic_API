@@ -135,3 +135,39 @@ Important Git Commands
 | Version control tool | Cloud hosting platform |
 | Works locally        | Works online           |
 | Tracks changes       | Stores repositories    |
+
+
+Day 1
+git init
+git add .
+git commit -m "Initial Flask setup"
+git push
+Day 2
+
+You add login API.
+
+git add .
+git commit -m "Added login API"
+git push
+Day 3
+
+You fix bugs.
+
+git add .
+git commit -m "Fixed API validation bugs"
+git push
+📘 Git vs GitHub
+Git	GitHub
+Version control tool	Cloud hosting platform
+Works locally	Works online
+Tracks changes	Stores repositories
+🎯 For Data Analyst Projects
+
+Use Git for:
+
+SQL projects
+Python scripts
+EDA notebooks
+Flask APIs
+Dashboards
+Portfolio projects
