@@ -1,0 +1,137 @@
+🚀 How to Use Git in VS Code (Step by Step)
+
+Git is a version control system used to:
+Track code changes
+Save project history
+Collaborate with teams
+
+Push code to GitHub
+🧠 Simple Understanding
+
+Think of Git like:
+
+Save points in a game
+You can return to previous versions anytime
+📦 Step 1 — Install Git
+
+Download Git:
+
+Git Official Website
+
+After installation, verify: git --version
+
+Example:
+
+git version 2.49.0
+📦 Step 2 — Install VS Code
+
+Download:
+
+Visual Studio Code
+
+📦 Step 3 — Configure Git (First Time Only)
+
+Open VS Code terminal:
+
+git config --global user.name "Your Name"
+
+git config --global user.email "your@email.com"
+
+Check configuration:
+
+git config --list
+📁 Step 4 — Open Your Project in VS Code
+
+Example:
+
+project-folder/
+│
+├── app.py
+├── data.csv
+
+Open folder in VS Code.
+
+🔧 Step 5 — Initialize Git
+
+Inside terminal:
+
+git init
+
+This creates a hidden .git folder.
+
+Now Git starts tracking your project.
+
+📌 Step 6 — Check Status
+git status
+
+Shows:
+
+New files
+Modified files
+Deleted files
+➕ Step 7 — Add Files
+Add single file
+git add app.py
+Add all files
+git add .
+💾 Step 8 — Commit Changes
+
+A commit is like a save point.
+
+git commit -m "Initial project setup"
+
+Example:
+
+git commit -m "Added Flask CRUD API"
+🌐 Step 9 — Create GitHub Repository
+
+Go to:
+
+GitHub
+
+Create:
+
+New Repository
+Example name: flask-crud-project
+🔗 Step 10 — Connect Local Project to GitHub
+
+Copy repository URL from GitHub.
+
+Example:
+
+https://github.com/username/flask-crud-project.git
+
+Run:
+
+git remote add origin https://github.com/username/flask-crud-project.git
+⬆️ Step 11 — Push Code to GitHub
+
+First push:
+
+git branch -M main
+
+git push -u origin main
+
+Later pushes:
+
+git push
+
+
+Important Git Commands
+| Command      | Purpose          |
+| ------------ | ---------------- |
+| git init     | Start git        |
+| git status   | Check changes    |
+| git add .    | Stage files      |
+| git commit   | Save changes     |
+| git push     | Upload to GitHub |
+| git pull     | Download updates |
+| git branch   | Show branches    |
+| git checkout | Switch branch    |
+
+📘 Git vs GitHub
+| Git                  | GitHub                 |
+| -------------------- | ---------------------- |
+| Version control tool | Cloud hosting platform |
+| Works locally        | Works online           |
+| Tracks changes       | Stores repositories    |
