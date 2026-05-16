@@ -1,0 +1,157 @@
+Run Command 
+uvicorn app:app --reload
+
+| Part | Meaning                 |
+| ---- | ----------------------- |
+| app  | filename (`app.py`)     |
+| :    | separator               |
+| app  | FastAPI object variable |
+
+
+Explanation:
+app:app
+│   │
+│   └── FastAPI object
+└────── filename
+
+Biggest Advantage of FastAPI
+Automatic API Documentation
+Open:http://127.0.0.1:8000/docs
+You get interactive Swagger UI automatically.
+This is one reason FastAPI became very popular.
+
+🧪 How to Test
+Step 1
+Open /docs
+
+Step 2
+Click:
+POST /user
+
+Step 3
+Click:
+Try it out
+
+Step 4
+Enter JSON:
+{
+  "name": "Ramya",
+  "age": 25
+}
+
+Step 5
+Click:
+Execute
+
+✅ Output Response
+{
+  "name": "Ramya",
+  "age": 25
+}
+
+🧠 What Happened Internally
+Input JSON
+{
+  "name": "Ramya",
+  "age": 25
+}
+↓
+FastAPI converts JSON → User object
+Using:
+class User(BaseModel):
+↓
+Function receives:
+user.name
+user.age
+↓
+Returns response JSON
+
+⚡ Performance Difference
+
+FastAPI is faster because:
+built on ASGI
+async support
+optimized architecture
+
+FastAPI - ASGI 
+🔹 ASGI (Used by FastAPI)
+ASGI stands for:
+Asynchronous Server Gateway Interface
+It is the modern replacement for WSGI.
+
+Used by:
+FastAPI
+Starlette
+Django async mode
+
+⚡ How ASGI Works
+ASGI supports:
+async programming
+concurrent requests
+WebSockets
+real-time apps
+
+Example:
+
+Request 1 → Running
+Request 2 → Running simultaneously
+Request 3 → Running simultaneously
+
+
+🧪 CRUD Example Route Comparison
+| Operation   | Flask              | FastAPI       |
+| ----------- | ------------------ | ------------- |
+| Get users   | `@app.route()`     | `@app.get()`  |
+| Create user | `methods=['POST']` | `@app.post()` |
+| Update user | `methods=['PUT']`  | `@app.put()`  |
+
+Asynchronous (ASGI)
+Task 1 running...
+Task 2 running...
+Task 3 running...
+
+Multiple tasks handled efficiently.
+
+Client
+   ↓
+ASGI Server
+   ↓
+FastAPI App
+
+servers used: Uvicorn,Hypercorn
+
+🔥 Why ASGI Became Popular
+
+Modern apps need:
+chat systems
+live notifications
+streaming
+AI APIs
+high concurrency
+
+WSGI struggles with these efficiently.
+
+ASGI handles them much better.
+
+📌 Real-Life Analogy
+ASGI
+
+Multiple counters:
+Many customers handled simultaneously
+
+| WSGI                                      | ASGI                             |
+| ----------------------------------------- | -------------------------------- |
+| Synchronous                               | Asynchronous                     |
+| Older standard                            | Modern standard                  |
+| Handles one request at a time efficiently | Handles many concurrent requests |
+| No native WebSocket support               | Supports WebSockets              |
+| Used by Flask                             | Used by FastAPI                  |
+
+| Feature           | WSGI                         | ASGI                                  |
+| ----------------- | ---------------------------- | ------------------------------------- |
+| Full Form         | Web Server Gateway Interface | Asynchronous Server Gateway Interface |
+| Execution         | Sync                         | Async                                 |
+| Speed             | Moderate                     | High                                  |
+| WebSockets        | No                           | Yes                                   |
+| Framework Example | Flask                        | FastAPI                               |
+| Best For          | Simple apps                  | Modern scalable APIs                  |

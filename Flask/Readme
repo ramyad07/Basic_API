@@ -1,0 +1,59 @@
+Run
+python app.py
+
+
+
+| Feature           | Flask             | FastAPI                |
+| ----------------- | ----------------- | ---------------------- |
+| Difficulty        | Easy              | Medium                 |
+| Speed             | Slower            | Very fast              |
+| Learning Curve    | Beginner friendly | Slightly advanced      |
+| Async Support     | Limited           | Built-in               |
+| Automatic Docs    | No                | Yes                    |
+| Data Validation   | Manual            | Automatic              |
+| Type Hint Support | Optional          | Strongly used          |
+| Best Use          | Small/medium apps | Modern production APIs |
+
+🔹 WSGI (Used by Flask)
+WSGI stands for:
+Web Server Gateway Interface
+It is the older Python web standard.
+
+Used by:
+Flask
+Django (traditional mode)
+
+📌 How WSGI Works
+WSGI handles:
+one request at a time
+synchronous execution
+
+Example flow:
+
+Request 1 → Process → Response
+Request 2 → Wait
+
+So if one request takes time:
+others may wait
+
+Synchronous (WSGI)
+Task 1 → Finish
+Task 2 → Start
+
+One-by-one execution.
+
+Client
+   ↓
+Web Server
+   ↓
+WSGI
+   ↓
+Flask App
+
+📌 Real-Life Analogy
+WSGI
+Single cashier:
+Customer 1 served fully
+Then customer 2
+
+servers used: Guvicorn,uWSGI
