@@ -1,0 +1,82 @@
+A REST API is the most common type of API used in web applications.
+
+REST stands for: REpresentational State Transfer
+
+🧠 Simple Real-World Idea
+Imagine a library system.
+You can:
+View books
+Add a new book
+Update book details
+Delete a book
+
+A REST API allows applications to perform these actions using URLs and HTTP methods.
+
+🔗 Basic Structure of REST API
+| Component   | Purpose           |
+| ----------- | ----------------- |
+| URL         | Resource location |
+| HTTP Method | Action to perform |
+| JSON        | Data format       |
+
+📌 Resource
+
+A resource is the data/object.
+Examples:
+users
+products
+books
+movies
+
+Example URL:
+https://example.com/books
+
+Here: books is the resource
+
+🌐 HTTP Methods in REST API
+| Method | Purpose             | SQL Equivalent |
+| ------ | ------------------- | -------------- |
+| GET    | Read data           | SELECT         |
+| POST   | Create data         | INSERT         |
+| PUT    | Update entire data  | UPDATE         |
+| PATCH  | Update partial data | UPDATE         |
+| DELETE | Remove data         | DELETE         |
+
+1️⃣ GET Request (Read Data)
+Request
+GET /books
+Meaning- Fetch all books.
+2️⃣ POST Request (Create Data)
+Request
+POST /books
+Meaning- Add a new book.
+3️⃣ PUT Request (Update Entire Record)
+Request
+PUT /books/1
+Meaning - Replace book with ID 1 completely.
+4️⃣ DELETE Request
+Request
+DELETE /books/1
+Meaning - Delete book with ID 1.
+
+🧭 REST API URL Example
+https://api.example.com/users/10
+| Part            | Meaning          |
+| --------------- | ---------------- |
+| https           | Protocol         |
+| api.example.com | Server           |
+| users           | Resource         |
+| 10              | Specific user ID |
+
+🔁 Request → Response Cycle
+Step-by-step flow
+1. Client sends request
+GET /users
+2. Server processes it
+3. Server sends response
+[
+  {
+    "id": 1,
+    "name": "John"
+  }
+]

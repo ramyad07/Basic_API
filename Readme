@@ -1,0 +1,61 @@
+An API stands for Application Programming Interface.
+
+In simple terms, it’s a way for different software programs to talk to each other.
+
+Think of an API like a waiter in a restaurant:
+
+You (the user/app) tell the waiter what you want.
+The waiter (API) takes your request to the kitchen (server).
+The kitchen prepares it.
+The waiter brings the result back to you.
+
+You don’t need to know how the kitchen works — the API handles that.
+
+💻 In tech terms
+
+An API:
+
+Defines rules and methods for communication between programs
+Lets apps request data or services from other apps
+Sends back responses (usually data like JSON)
+📱 Real-life examples
+When you use a weather app, it calls a weather API to get data
+Logging in with Google uses an API from Google
+Payment systems (like PayPal) use APIs to process transactions
+
+
+🧠 Real-world API flow
+
+Your Python code → API URL → Server → Response → Your program
+
+Common APIs used by Data Analysts & Developers
+Weather APIs
+Stock market APIs
+Maps APIs
+Payment APIs
+Social media APIs
+AI APIs
+
+| Term     | Meaning            |
+| -------- | ------------------ |
+| Endpoint | API URL            |
+| Request  | Asking for data    |
+| Response | Data returned      |
+| JSON     | Common data format |
+| GET      | Retrieve data      |
+| POST     | Send data          |
+
+Example of GET vs POST
+GET
+Used to fetch data.
+requests.get(url)
+
+POST
+Used to send data.
+requests.post(url, json=data)
+
+APIs are useful for:
+Collecting live data
+Automating reports
+Building dashboards
+Connecting SQL + Python workflows
